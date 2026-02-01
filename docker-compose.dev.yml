@@ -1,0 +1,32 @@
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+services:
+  frontend:
+    build:
+      target: development
+    volumes:
+      - ./frontend/src:/app/src
+    environment:
+      - NODE_ENV=development
+      - BACKEND_URL=http://backend:8000
+    ports:
+      - "3000:3000"
+
+  backend:
+    build:
+      target: development
+    volumes:
+      - ./backend/src:/app/src
+    environment:
+      - NODE_ENV=development
+    ports:
+      - "8000:8000"
+
+  postgres:
+    ports:
+      - "5432:5432"
+
+  minio:
+    ports:
+      - "9000:9000"
+      - "9001:9001"

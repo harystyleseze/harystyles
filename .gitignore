@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/.next/
+backend/dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Docker volumes (local)
+postgres_data/
+minio_data/
+
+# Caddy data
+caddy_data/
+caddy_config/
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Drizzle
+backend/src/db/migrations/meta/
+
+# Test
+coverage/
